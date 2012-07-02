@@ -1,3 +1,4 @@
+# Introduction
 Task Dialog project aims to create a trivial Task Dialog API for Swing as described at http://msdn.microsoft.com/en-us/library/aa511268.aspx. 
 
 The goals are:
