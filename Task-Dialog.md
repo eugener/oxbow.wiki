@@ -1,5 +1,4 @@
-
-## Introduction 
+## Introduction
 
 Task Dialog project aims to create a trivial Task Dialog API for Swing as described at http://msdn.microsoft.com/en-us/library/aa511268.aspx. 
 
@@ -11,6 +10,7 @@ Task Dialog API is deliberately made to be very simple, so it wouldn't clutter y
 
 NOTE:The library has only one dependency: `MigLayout v3.7.2`. Nothing has to be done if you use Maven to build the project, otherwise `MigLayout` library can be downloaded from http://www.migcalendar.com/miglayout/versions/
 
+## Overview 
 Task dialog has three major areas: message, details and footer. 
 
 ### Message Area
@@ -36,10 +36,46 @@ Footer (see `TaskDialog.Footer` interface) is optional and it's elements can be 
 * checkbox selected (optional)
 * text (optional. if set text will show up)
 
-### Some examples
-![Task Dialog 1](http://mcoj.files.wordpress.com/2010/02/taskdialog-footer.jpg?w=532&h=249)
-![Task Dialog 2](http://mcoj.files.wordpress.com/2010/02/taskdialog-nimbus.jpg?w=485&h=270)
-![Task Dialog 3](http://mcoj.files.wordpress.com/2010/03/taskdialog-mac2.png?w=444&h=343)
-![Task Dialog 4](http://mcoj.files.wordpress.com/2010/03/taskdialog-showexception.jpg?w=502&h=268)
+## Common Use Cases
+Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and can be illustrated by the following code
+    ```java
+    TaskDialogs.inform( "You've won!", "The game is over with the 15:3 score");
+    TaskDialogs.isConfirmed( "Are you sure you want to quit?", "Please do not quit yet!");
+    int choice = TaskDialogs.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be" );
+    try {
+       new BigDecimal("seven");
+    } catch( Throwable ex ) {
+       TaskDialogs.showException(ex);
+    }
+    ```
+It produces following set of dialogs:
 
-![Task Dialog 5](http://mcoj.files.wordpress.com/2010/04/taskdialog-commandlinkwin1.jpg?w=397&h=341)
+![d1](http://mcoj.files.wordpress.com/2010/03/taskdialog-info.jpg)
+![](http://mcoj.files.wordpress.com/2010/03/taskdialog-warn.jpg?w=331&h=191)
+![](http://mcoj.files.wordpress.com/2010/03/taskdialog-radiochoice.jpg?w=337&h=266)
+![](http://mcoj.files.wordpress.com/2010/03/taskdialog-showexception.jpg?w=502&h=268)
+
+## Customizable UI resources
+
+Following the Swing standards, the defaults for resources (such as colors, fonts, icons) used by the library are stored in `UIDefaults`.  
+
+This way, the dialog can be customized by simply replacing these defaults with desired ones. Defaults are set on the first use of the `TaskDialog` class. List of keys can be found in `IDesign` interface.
+
+## i18n support
+
+Common text in the dialog can be shown in any language by putting locale specific resource bundle named `task-dialog_<locale_id>.properties` on the classpath and switching default locale. 
+The library has following built-in bundles under ’src/main/resources’:
+<table>
+  <tr><th>Bundle</th><th>Locale</th></tr>
+  <tr><td>Default</td><td>en</td></tr>
+  <tr><td>Spanish</td><td>es</td></tr>
+  <tr><td>French</td><td>fr</td></tr>
+  <tr><td>Italian</td><td>it</td></tr>
+  <tr><td>German</td><td>de</td></tr>
+  <tr><td>Polish</td><td>pl</td></tr>
+  <tr><td>Chinese</td><td>cn</td></tr>
+  <tr><td>Portuguese</td><td>pt_PT</td></tr>
+  <tr><td>Brazilian</td><td>pt_BR</td></tr>
+</table>  
+
+More info about on Java i18n support can be found at http://java.sun.com/docs/books/tutorial/i18n/resbundle/propfile.html
