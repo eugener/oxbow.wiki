@@ -1,6 +1,6 @@
 ## Introduction
 
-Task Dialog is a trivial API for creation of task dialogs in Swing according to http://msdn.microsoft.com/en-us/library/aa511268.aspx. 
+Task Dialog is a trivial API for task dialogs creation in Swing according to Microsoft standard (http://msdn.microsoft.com/en-us/library/aa511268.aspx.) 
 
 The goals are:
 * Provide Look and Feel independent UI.
