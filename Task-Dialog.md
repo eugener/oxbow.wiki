@@ -38,7 +38,7 @@ Footer (see `TaskDialog.Footer` interface) is optional and it's elements can be 
 
 ## Common Use Cases
 Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and can be illustrated by the following code
-    ```java
+```java
     TaskDialogs.inform( "You've won!", "The game is over with the 15:3 score");
     TaskDialogs.isConfirmed( "Are you sure you want to quit?", "Please do not quit yet!");
     int choice = TaskDialogs.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be" );
@@ -47,7 +47,7 @@ Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and 
     } catch( Throwable ex ) {
        TaskDialogs.showException(ex);
     }
-    ```
+```
 It produces following set of dialogs:
 
 ![d1](http://mcoj.files.wordpress.com/2010/03/taskdialog-info.jpg)
@@ -82,7 +82,7 @@ More info about on Java i18n support can be found at http://java.sun.com/docs/bo
 
 ##Command Links
 From the API point of view implementing command link based task dialog is very simple.
-    ```java
+```java
     int choice = TaskDialogs.choice( 
        "What do you want to do with your game in\nprogress?", 
        "", 
@@ -93,7 +93,7 @@ From the API point of view implementing command link based task dialog is very s
                        "This is counted\nas a loss in your statistics." ), 
        new CommandLink("Don't exit", "Return to your game progress" )
     );
-    ```
+```
 This produces the following dialog
 
 ![](http://getfile7.posterous.com/getfile/files.posterous.com/import-ljff/vhenfqJgExaqgtHgjnrAJwsfHenHihwiJonJFhhmwGAEwyjblDhobapvdovk/media_httpmcojfileswo_Ebhfe.jpg.scaled500.jpg)
