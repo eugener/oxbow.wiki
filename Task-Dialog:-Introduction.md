@@ -6,7 +6,7 @@ The goals are:
 
 Task Dialog API is deliberately made to be very simple, so it wouldn't clutter your business logic. It has i18n support and is carefully designed to work great with any look and feel out of the box. 
 
-NOTE:The library has only one dependency: `MigLayout v3.7.2`. Nothing has to be done if you use Maven to build the project, otherwise `MigLayout` library can be downloaded from http://www.migcalendar.com/miglayout/versions/ http://www.migcalendar.com/miglayout/versions/
+NOTE:The library has only one dependency: `MigLayout v3.7.2`. Nothing has to be done if you use Maven to build the project, otherwise `MigLayout` library can be downloaded from http://www.migcalendar.com/miglayout/versions/
 
 Task dialog has three major areas: message, details and footer. 
 
