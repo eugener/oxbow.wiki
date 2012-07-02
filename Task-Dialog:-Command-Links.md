@@ -1,5 +1,5 @@
 From the API point of view implementing command link based task dialog is very simple.
-
+    ```java
     int choice = TaskDialogs.choice( 
        "What do you want to do with your game in\nprogress?", 
        "", 
@@ -8,8 +8,9 @@ From the API point of view implementing command link based task dialog is very s
                        "This will\noverwrite any previosely saved games."), 
        new CommandLink("Exit and don't save", "Exit without saving your game. " + 
                        "This is counted\nas a loss in your statistics." ), 
-       new CommandLink("Don't exit", "Return to your game progress" ));
-
+       new CommandLink("Don't exit", "Return to your game progress" )
+    );
+    ```
 This produces the following dialog
 
 ![](http://getfile7.posterous.com/getfile/files.posterous.com/import-ljff/vhenfqJgExaqgtHgjnrAJwsfHenHihwiJonJFhhmwGAEwyjblDhobapvdovk/media_httpmcojfileswo_Ebhfe.jpg.scaled500.jpg)
