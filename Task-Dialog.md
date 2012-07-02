@@ -78,7 +78,7 @@ The library has following built-in bundles under ’src/main/resources’:
   <tr><td>Brazilian</td><td>pt_BR</td></tr>
 </table>  
 
-More info about on Java i18n support can be found at http://java.sun.com/docs/books/tutorial/i18n/resbundle/propfile.html
+More info about Java i18n support can be found at http://java.sun.com/docs/books/tutorial/i18n/resbundle/propfile.html
 
 ##Command Links
 From the API point of view implementing command link based task dialog is very simple.
