@@ -30,3 +30,20 @@ Graphic environment information can be used to make full screen shots
 DisplayMode dm = Screenshot.getDisplayInfo().get(0); // get information for display 0
 Screenshot shot = Screenshot.capture( dm.getWidth(),dm.getHeight());
 ```
+
+#### Operating System
+
+This is an enum which allows to find out what the current OS is and retrieve some of it's properties. Usage example:
+
+```scala
+switch( OperatingSystem.getCurrent() ) {
+   case MACOS  : return new MacOsContentDesign();
+   case LINUX  : return new LinuxContentDesign();
+   case WINDOWS: return new WindowsContentDesign();
+   default   : return new DefaultContentDesign();
+}
+```
+Operating system properties available:
+* Name
+* Version
+* Archtecture
