@@ -1,4 +1,4 @@
-   
+<g:plusone size="medium" annotation="inline"></g:plusone>   
 **SwingBits** library is a collection of useful Swing components and utilities. Here are some of the features
    
 #### Table Filtering
