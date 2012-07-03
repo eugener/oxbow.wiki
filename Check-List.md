@@ -1,5 +1,3 @@
-### Check List 
-
 The main idea for this implementation is to be able add "check list" functionality to an existing `JList`. This way when designing complex UI `JList` can be used - no need to add any special components.
 
 ```java
