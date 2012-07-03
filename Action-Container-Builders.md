@@ -1,5 +1,3 @@
-####Action Container Builders
-
 Actions are used to separate functionality and state from specific UI component and can be associated with buttons, menus etc. 
 
 Sophisticated Swing applications use synchronized system of tool bars, top menus and context menus to simplify user interaction. All of these components can be thought of as action containers. Building them takes a lot time and code. Swing-bits provides a very simple way of accomplishing such task: first a hierarchy of actions is created and then any action container can be built using it (usually in one line of code). Here is an example: 
