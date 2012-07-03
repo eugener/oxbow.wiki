@@ -4,10 +4,10 @@ Sophisticated Swing applications use synchronized system of tool bars, top menus
 
 ```scala
 
-import static com.ezware.oxbow.swingbits.action.Actions.actions;
-import static com.ezware.oxbow.swingbits.action.Actions.collapsedGroup;
-import static com.ezware.oxbow.swingbits.action.Actions.expandedGroup;
-import static com.ezware.oxbow.swingbits.action.Actions.separator;
+import static org.oxbow.swingbits.action.Actions.actions;
+import static org.oxbow.swingbits.action.Actions.collapsedGroup;
+import static org.oxbow.swingbits.action.Actions.expandedGroup;
+import static org.oxbow.swingbits.action.Actions.separator;
 
 Icon icon = new ImageIcon( getClass().getResource("pin_blue.png"));
 
