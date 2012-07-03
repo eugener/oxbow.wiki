@@ -31,7 +31,7 @@ If default search using `toString` method is not satisfactory then custom 'objec
 
 #### Custom Table Filter Implementations
 
-In certain cases (like older versions of JXTable from SwingX library) default `RowFilter` based filtering will not work. This can be solved by custom implementation of `ITableFilter`. Such an implementation for JXTable is shown in [JXTableFilterImpl here]. In this case the signature of using `TableRowFilterSupport` will look slightly different:
+In certain cases (like older versions of JXTable from SwingX library) default `RowFilter` based filtering will not work. This can be solved by custom implementation of `ITableFilter`. Such an implementation for JXTable is shown in [JXTableFilter](https://github.com/eugener/oxbow/wiki/JTable-Filter-Implementation). In this case the signature of using `TableRowFilterSupport` will look slightly different:
 
 ```scala
 JTable table = TableRowFilterSupport.forFilter(new JXTableFilter(new JXTable())).searchable(true).apply();
