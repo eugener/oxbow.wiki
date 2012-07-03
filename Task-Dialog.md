@@ -78,7 +78,7 @@ More info about Java i18n support can be found at http://java.sun.com/docs/books
 
 ##Command Links
 From the API point of view implementing command link based task dialog is very simple.
-```java
+```scala
     int choice = TaskDialogs.choice( 
        "What do you want to do with your game in\nprogress?", 
        "", 
