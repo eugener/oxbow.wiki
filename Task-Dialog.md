@@ -34,7 +34,7 @@ Footer (see `TaskDialog.Footer` interface) is optional and it's elements can be 
 
 ## Common Use Cases
 Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and can be illustrated by the following code
-```java
+```scala
     TaskDialogs.inform( "You've won!", "The game is over with the 15:3 score");
     TaskDialogs.isConfirmed( "Are you sure you want to quit?", "Please do not quit yet!");
     int choice = TaskDialogs.radioChoice("You've got selection to make", "Go ahead", 1, "Yes", "No", "May be" );
