@@ -1,7 +1,7 @@
 ## SwingBits Documentation
-* [[Table Filtering|Table-Filtering]]
+* [[Table Filtering]]
 * [[Task Dialog]]
-* [[Action Container Builders|Action-Container-Builders]]
-* [[Check List|Check-List]]
-* [[Swing Utilities|Swing-Utilities]]
-* [[Other Utilities|Other-Utilities]]
+* [[Action Container Builders]]
+* [[Check List]
+* [[Swing Utilities]
+* [[Other Utilities]
