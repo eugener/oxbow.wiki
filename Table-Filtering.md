@@ -1,6 +1,6 @@
 #### Overview
 
-Any JTable can be decorated with row filter UI based on [RowFilter](http://download.oracle.com/javase/6/docs/api/javax/swing/RowFilter.html) class added to [JTable API](http://download.oracle.com/javase/6/docs/api/javax/swing/JTable.html) in Java 6.
+Starting with Java 6 any [JTable](http://docs.oracle.com/javase/6/docs/api/javax/swing/JTable.html) can be decorated with row filter UI based on [RowFilter](http://download.oracle.com/javase/6/docs/api/javax/swing/RowFilter.html).
 All classes can be found in the `org.oxbow.swingbits.table.filter` package
 
 Existing table can be decorated as:
@@ -31,7 +31,7 @@ If default search using `toString` method is not satisfactory then custom 'objec
 
 #### Custom Table Filter Implementations
 
-In certain cases (like older versions of JXTable from SwingX library) default `RowFilter` based filtering will not work. This can be solved by custom implementation of `ITableFilter`. Such an implementation for JXTable is shown in [JXTableFilter](https://github.com/eugener/oxbow/wiki/JTable-Filter-Implementation). In this case the signature of using `TableRowFilterSupport` will look slightly different:
+In certain cases (like older versions of JXTable from SwingX library) default `RowFilter` based filtering will not work. This can be solved by custom implementation of `ITableFilter`. Such an implementation is shown [[here|JXTable-Filter-Implementation]]. In this case the signature of using `TableRowFilterSupport` will look slightly different:
 
 ```scala
 JTable table = TableRowFilterSupport.forFilter(new JXTableFilter(new JXTable())).searchable(true).apply();
