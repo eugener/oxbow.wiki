@@ -86,13 +86,12 @@ From the API point of view implementing command link based task dialog is very s
        new CommandLink("Exit and save my game", "Save your game in progress, then exit. " + 
                        "This will\noverwrite any previosely saved games."), 
        new CommandLink("Exit and don't save", "Exit without saving your game. " + 
-                       "This is counted\nas a loss in your statistics." ), 
-       new CommandLink("Don't exit", "Return to your game progress" )
+                       "This is counted\nas a loss in your statistics." )
     );
 ```
 This produces the following dialog
 
-![](http://getfile7.posterous.com/getfile/files.posterous.com/import-ljff/vhenfqJgExaqgtHgjnrAJwsfHenHihwiJonJFhhmwGAEwyjblDhobapvdovk/media_httpmcojfileswo_Ebhfe.jpg.scaled500.jpg)
+![](http://s3.amazonaws.com/files.posterous.com/temp-2012-07-04/HxjrilyvuiazloAkpJbtdmwtGbaofwhkhCchmcEhzatxFiazlbCCAiChgaxg/WindowChoiceDlg.png.scaled500.png?AWSAccessKeyId=AKIAJFZAE65UYRT34AOQ&Expires=1341436647&Signature=SMplHmYpNvtIr6Y%2Beg5Q2wP06ps%3D)
 
 It is possible to pass a custom icon into command link. By default standard “green arrow” icon is shown. All the text in command link obeys overall style rules of the dialog and can be expressed in HTML.
 
