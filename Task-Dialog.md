@@ -91,7 +91,7 @@ From the API point of view implementing command link based task dialog is very s
 ```
 This produces the following dialog
 
-![](http://s3.amazonaws.com/files.posterous.com/temp-2012-07-04/HxjrilyvuiazloAkpJbtdmwtGbaofwhkhCchmcEhzatxFiazlbCCAiChgaxg/WindowChoiceDlg.png.scaled500.png?AWSAccessKeyId=AKIAJFZAE65UYRT34AOQ&Expires=1341436647&Signature=SMplHmYpNvtIr6Y%2Beg5Q2wP06ps%3D)
+![](http://mcoj.files.wordpress.com/2012/07/winchoicedlg.png)
 
 It is possible to pass a custom icon into command link. By default standard “green arrow” icon is shown. All the text in command link obeys overall style rules of the dialog and can be expressed in HTML.
 
