@@ -17,4 +17,4 @@ Several important methods are bubbled up from the model to the `CheckList` class
 
 `CheckList` is used in table filter UI:
 
-![](http://posterous.com/getfile/files.posterous.com/temp-2011-02-12/urHfxFcCauFwsagsnuHbHnpudGyvmCHFeIdHmCjqxjhaHekzGmuBasHuuDwk/table-filter.png.scaled1000.png)
+![](images/TableFiltering-no-search.png)
