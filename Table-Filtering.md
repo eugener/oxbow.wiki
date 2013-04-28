@@ -20,7 +20,8 @@ JTable table = TableRowFilterSupport
 
 The table will aquire Excel-like filtering UI such as:
 
-![](http://mcoj.files.wordpress.com/2011/02/swing-bits-table-filter.png)
+![](images/TableFiltering-no-search.png)
+
 
 Search in column popup can be enabled also:
 
@@ -30,7 +31,7 @@ JTable table = TableRowFilterSupport
                   .searchable(true)
                   .apply();
 ```
-![](http://posterous.com/getfile/files.posterous.com/temp-2011-02-12/urHfxFcCauFwsagsnuHbHnpudGyvmCHFeIdHmCjqxjhaHekzGmuBasHuuDwk/table-filter.png.scaled1000.png)
+![](images/TableFiltering-with-search.png)
 
 If default search using `toString` method is not satisfactory then custom 'object to string' translator can be added.
 
@@ -48,7 +49,7 @@ JTable table = TableRowFilterSupport
 #### Check List actions
 Since version 0.0.3 check list shows actions on top of check items by default. Currently only one action ("(All)" is available with the plan to add more standard ones and provide the ability to create custom ones. 
 
-![](http://posterous.com/getfile/files.posterous.com/temp-2011-02-14/qyHFuvhhnBouGlzeaJvnpbwGdFAcvudGgszbofAElhpFxoyrxkGJHBFaDdti/TableFilter_Actions.png)
+![](images/TableFiltering-seach-actions.png)
 
 It is possible to hide the actions:
 
