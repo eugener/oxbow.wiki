@@ -57,11 +57,11 @@ Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and 
 ```
 It produces following set of dialogs:
 
-![d1](http://mcoj.files.wordpress.com/2010/03/taskdialog-info.jpg)
-![](http://mcoj.files.wordpress.com/2010/03/taskdialog-warn.jpg?w=331&h=191)
-![](http://mcoj.files.wordpress.com/2010/03/taskdialog-radiochoice.jpg?w=337&h=266)
-![](http://mcoj.files.wordpress.com/2012/07/windowslaf-checkchoicedialog.png)
-![](http://mcoj.files.wordpress.com/2010/03/taskdialog-showexception.jpg?w=502&h=268)
+![](images/TaskDialog-inform-win.jpg)
+![](images/TaskDialog-warn-win.jpg)
+![](images/TaskDialog-radio-choice-win.jpg)
+![](images/TaskDialog-check-choice-win.png)
+![](images/TaskDialog-exception-win.jpg)
 
 ### Customizable UI resources
 
@@ -103,10 +103,10 @@ From the API point of view implementing command link based task dialog is very s
 ```
 This produces the following dialog
 
-![](http://mcoj.files.wordpress.com/2012/07/winchoicedlg.png)
+![](images/TaskDialog-commandLinks-win.png)
 
 It is possible to pass a custom icon into command link. By default standard “green arrow” icon is shown. All the text in command link obeys overall style rules of the dialog and can be expressed in HTML.
 
 Overall look and feel on Windows tries to closely resemble current Windows standard. Mac OS UI guidelines do not specify anything similar to the command links so framework resorts to the use of standard buttons.
 
-![](http://getfile3.posterous.com/getfile/files.posterous.com/import-ljff/HhxHtydEhpfiyFIErciltnsuygFskAaxgbjFtkawuucwetmAagzvnCqwFGnF/media_httpmcojfileswo_Cvkwk.png.scaled500.png)
+![](images/TaskDialog-commandLinks-mac.png)
