@@ -5,7 +5,7 @@ All classes can be found in the `org.oxbow.swingbits.table.filter` package
 
 Existing table can be decorated as:
 
-```scala
+```java
 JTable table = new JTable();
 TableRowFilterSupport.forTable(table).apply();
 ```
@@ -25,7 +25,7 @@ The table will aquire Excel-like filtering UI such as:
 
 Search in column popup can be enabled also:
 
-```scala
+```java
 JTable table = TableRowFilterSupport
                   .forTable(new JTable())
                   .searchable(true)
@@ -39,7 +39,7 @@ If default search using `toString` method is not satisfactory then custom 'objec
 
 In certain cases (like older versions of JXTable from SwingX library) default `RowFilter` based filtering will not work. This can be solved by custom implementation of `ITableFilter`. Such an implementation is shown [[here|JXTable-Filter-Implementation]]. In this case the signature of using `TableRowFilterSupport` will look slightly different:
 
-```scala
+```java
 JTable table = TableRowFilterSupport
                   .forFilter(new JXTableFilter(new JXTable()))
                   .searchable(true)
@@ -53,7 +53,7 @@ Since version 0.0.3 check list shows actions on top of check items by default. C
 
 It is possible to hide the actions:
 
-```scala
+```java
 JTable table = TableRowFilterSupport
                   .forTable(new JTable())
                   .searchable(true)
