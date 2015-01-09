@@ -34,7 +34,7 @@ Footer (see `TaskDialog.Footer` interface) is optional and it's elements can be 
 
 ### Common Use Cases
 Common uses cases are covered by `TaskDialogs` class. It's usage is trivial and can be illustrated by the following code
-```scala
+```java
     // Information Dialog
     TaskDialogs.inform( "You've won!", "The game is over with the 15:3 score");
 
@@ -90,7 +90,7 @@ More info about Java i18n support can be found at http://java.sun.com/docs/books
 
 ### Command Links
 From the API point of view implementing command link based task dialog is very simple.
-```scala
+```java
     int choice = TaskDialogs.choice( 
        "What do you want to do with your game in\nprogress?", 
        "", 
