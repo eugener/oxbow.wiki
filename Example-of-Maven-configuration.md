@@ -1,3 +1,5 @@
+_Courtesy of @nbauma109_
+
 The maven pom file:
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0"
