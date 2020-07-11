@@ -5,3 +5,4 @@
 * [[Check List]]
 * [[Swing Utilities]]
 * [[Other Utilities]]
+* [[Example of Maven configuration]]
