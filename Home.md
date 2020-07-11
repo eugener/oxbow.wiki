@@ -5,3 +5,4 @@
 * [Check List](https://github.com/eugener/oxbow/wiki/Check-List)
 * [Swing Utilities](https://github.com/eugener/oxbow/wiki/Swing-Utilities)
 * [Other Utilities](https://github.com/eugener/oxbow/wiki/Other-Utilities)
+* [[Example of Maven configuration]]
